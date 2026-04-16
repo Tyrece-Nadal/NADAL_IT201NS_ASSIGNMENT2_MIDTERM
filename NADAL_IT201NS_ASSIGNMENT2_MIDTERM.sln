@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NADAL_IT201NS_ASSIGNMENT2_MIDTERM", "NADAL_IT201NS_ASSIGNMENT2_MIDTERM\NADAL_IT201NS_ASSIGNMENT2_MIDTERM.csproj", "{2E9D8625-75C3-47C8-9E31-83D29DEAB676}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E9D8625-75C3-47C8-9E31-83D29DEAB676}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E9D8625-75C3-47C8-9E31-83D29DEAB676}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E9D8625-75C3-47C8-9E31-83D29DEAB676}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E9D8625-75C3-47C8-9E31-83D29DEAB676}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2AEE3A72-0612-4D8F-AA29-F3DBC585F6F3}
+	EndGlobalSection
+EndGlobal
